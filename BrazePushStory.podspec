@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name              = 'BrazePushStory'
-  s.version           = '19.1.0'
+  s.version           = '19.2.0'
   s.summary           = 'Braze notification content extension library providing support for Push Stories.'
 
   s.homepage          = 'https://braze.com'
@@ -9,8 +9,8 @@ Pod::Spec.new do |s|
   s.authors           = 'Braze, Inc.'
 
   s.source            = {
-    :http => 'https://github.com/braze-inc/braze-swift-sdk-prebuilt-static/releases/download/19.1.0/BrazePushStory.zip',
-    :sha256 => '9139db54d1bbdf394282f0e5e981e4e235cad6f6568a3f97d0ee1aa906e062a0'
+    :http => 'https://github.com/braze-inc/braze-swift-sdk-prebuilt-static/releases/download/19.2.0/BrazePushStory.zip',
+    :sha256 => 'd59a3dbb533920b9821dc0d715cac3da8d4cf6fdf80239d1020b6a772ce0f065'
   }
 
   s.swift_version               = '5.0'

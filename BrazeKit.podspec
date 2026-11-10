@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name              = 'BrazeKit'
-  s.version           = '19.1.0'
+  s.version           = '19.2.0'
   s.summary           = 'Braze Main SDK library providing support for analytics and push notifications.'
 
   s.homepage          = 'https://braze.com'
@@ -9,8 +9,8 @@ Pod::Spec.new do |s|
   s.authors           = 'Braze, Inc.'
 
   s.source            = {
-    :http => 'https://github.com/braze-inc/braze-swift-sdk-prebuilt-static/releases/download/19.1.0/BrazeKit.zip',
-    :sha256 => 'e727cea5fbcc4bd860036e9494a260cf16079e04b0840ac440939c67f47c505d'
+    :http => 'https://github.com/braze-inc/braze-swift-sdk-prebuilt-static/releases/download/19.2.0/BrazeKit.zip',
+    :sha256 => 'a905f034e3f40c031109f2819992fdbf00a0c9b7b146929cdf5ba527b9b80af5'
   }
 
   s.swift_version               = '5.0'
